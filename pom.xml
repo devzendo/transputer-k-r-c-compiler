@@ -178,18 +178,6 @@
                 </executions>
             </plugin>
             -->
-
-            <plugin>
-                <groupId>org.sonatype.plugins</groupId>
-                <artifactId>nexus-staging-maven-plugin</artifactId>
-                <version>1.7.0</version>
-                <extensions>true</extensions>
-                <configuration>
-                    <serverId>devzendo</serverId>
-                    <nexusUrl>http://nexus.build.devzendo.org:8081/nexus/</nexusUrl>
-                    <skipStagingRepositoryClose>true</skipStagingRepositoryClose> <!-- because we have many platforms to deploy from -->
-                </configuration>
-            </plugin>
         </plugins>
     </build>
 

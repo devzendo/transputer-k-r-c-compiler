@@ -6,7 +6,7 @@
 
     <groupId>org.devzendo</groupId>
     <artifactId>transputer-k-r-c-compiler</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.2-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>Transputer Kernighan and Ritchie C Compiler/Assembler</name>
     <description>C Compiler for the Parachute 32-bit Inmos T414/T800/T801/T805 Transputer emulator.
